@@ -18,7 +18,7 @@ ex1_button.addEventListener("click", () => {
 function displayTextInEx2Content(text)
 {
   let ex2_content = document.getElementById("ex2_content");
-  ex2_content.innerText = text;
+  ex2_content.textContent = text;
 }
 
 ex2_text.addEventListener("input",()=>{
